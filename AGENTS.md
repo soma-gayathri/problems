@@ -26,6 +26,14 @@ For each learning session:
 5. Post-session LeetCode recommendations.
 6. Update progress tracker.
 
+## Coding Practice Testing Style (Default)
+
+When generating starter code for practice:
+1. Provide empty method blocks for algorithm implementation (`TODO`), not full solutions.
+2. Provide empty test-case blocks (`TODO`) in `main` so learner fills inputs and expected outputs.
+3. Keep code compilable/runnable by default with test toggles or skipped-test guards.
+4. Use this as the default for DSA topic practice unless explicitly asked for full solutions.
+
 ## Repository Organization Rules
 
 Keep content organized by learning track:
