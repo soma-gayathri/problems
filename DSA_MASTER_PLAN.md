@@ -115,6 +115,7 @@ Checkpoint target:
 - Topic folders:
   - `topics/07-graphs`
   - `topics/08-dynamic-programming-greedy`
+  - `topics/10-greedy-algorithms` (dedicated greedy deep dive)
 
 Checkpoint target:
 - 100 to 130 cumulative problems.
@@ -219,6 +220,7 @@ Tag each problem:
 - `topics/07-graphs/AGENTS.md`
 - `topics/08-dynamic-programming-greedy/AGENTS.md`
 - `topics/09-leetcode-interview-prep/AGENTS.md`
+- `topics/10-greedy-algorithms/AGENTS.md`
 - `PROGRESS_TRACKER_TEMPLATE.md`
 
 ## 11) How We Will Run Live Sessions

@@ -28,3 +28,23 @@ https://cp-algorithms.com/graph/breadth-first-search.html
 
 7. VisuAlgo (interactive visualizations for data structures and algorithms)  
 https://visualgo.net/en
+
+## Greedy Algorithms (Added)
+
+8. GeeksforGeeks: Introduction to Greedy Algorithms  
+https://www.geeksforgeeks.org/dsa/introduction-to-greedy-algorithm-data-structures-and-algorithm-tutorials/
+
+9. GeeksforGeeks: Greedy Algorithms General Structure  
+https://www.geeksforgeeks.org/dsa/greedy-algorithms-general-structure-and-applications/
+
+10. HackerEarth: Basics of Greedy Algorithms  
+https://www.hackerearth.com/practice/algorithms/greedy/basics-of-greedy-algorithms/tutorial/
+
+11. freeCodeCamp Forum: Greedy Algorithms Guide  
+https://forum.freecodecamp.org/t/greedy-algorithms/297489
+
+12. Abdul Bari (YouTube channel)  
+https://www.youtube.com/@abdul_bari
+
+13. NeetCode (YouTube channel)  
+https://www.youtube.com/@NeetCode

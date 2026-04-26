@@ -13,6 +13,7 @@ Future expansion: web development, system design, AI/ML, and project-based learn
 - Master DSA roadmap: `DSA_MASTER_PLAN.md`
 - Weekly tracker: `PROGRESS_TRACKER_TEMPLATE.md`
 - Topic plans: `topics/*/AGENTS.md`
+- Dedicated Greedy topic: `topics/10-greedy-algorithms/AGENTS.md`
 - Source references: `REFERENCES.md`
 
 ## Session Workflow (Default)
@@ -54,5 +55,6 @@ When adding a new major topic:
 Until we migrate, the active DSA curriculum remains under:
 - `DSA_MASTER_PLAN.md`
 - `topics/`
+- `topics/10-greedy-algorithms/AGENTS.md` for a focused Greedy track
 
 If we reorganize later, move DSA content into `learning_tracks/dsa/` without changing learning order.

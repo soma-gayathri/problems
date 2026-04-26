@@ -6,6 +6,9 @@ Teach optimization techniques:
 - DP for overlapping subproblems.
 - Greedy when local choice leads to global optimum.
 
+Note:
+- For a dedicated, deeper Greedy module with standard session template and curated resources, continue in `topics/10-greedy-algorithms/AGENTS.md`.
+
 ## Concept Brief
 
 Dynamic Programming:
